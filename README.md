@@ -430,7 +430,7 @@ Chuning Wang
 
 ---
 
-### Ver 1.1.3 [ongoing]
+### Ver 1.1.3 
 
 Move all iceplume related functions to one file *ROMS/IcePlume/iceplume.F* to pack it in a module **iceplume_mod**. The purpose is to seal the iceplume module to avoid accidental access of other model components. This is part of the preparation for coupling with an icesheet model, potentially the FISOC coupling system.
 
@@ -444,8 +444,16 @@ Add new method ICEPLUME_DET_SMOOTH. This method allows a smooth transition from 
 Chuning Wang
 2021-06-22
 
+---
 
-[1]: https://latex.codecogs.com/svg.image?\begin{aligned}\frac{d}{dz}[Au]&=\alpha&space;L_cu&plus;L_m\dot{m}\\\\\frac{d}{dz}[Au^2]&=g'A&plus;L_mC_du^2\\\\\frac{d}{dz}[AuT_p]&=\alpha&space;L_cuT_a&plus;L_m\dot{m}T_b-L_m\Gamma_TC_d^{1/2}u(T_p-T_b)\\\\\frac{d}{dz}[AuS_p]&=\alpha&space;L_cuS_a&plus;L_m\dot{m}S_b-L_m\Gamma_SC_d^{1/2}u(S_p-S_b)\end{aligned}
+### Ver 1.2.0 [ongoing]
+
+Updated rims-iceplume to work with ROMS 4.2 
+
+Elias Hunter
+2026-12-11
+
+[1]: https://latex.codecogs.com/svg.image?\begin{aligned}\frac{d}{dz}[Au]&=\alpha&space;L_cu&plus;L_m\dot{m}\\\\\frac{d}{dz}[Au^2]&=g'A&plus;L_mC_du^2\\\\\frac{d}{dz}[AuT_p]&=\alpha&space;L_cuT_a&plus;L_m\dot{m}T_b-L_m\Gamma_TC_d^{1/2}u(T_p-T_b)\\\\\frac{d}{dz}[AuS_p]&=\alpha&space;L_cuS_a&plus;L_m\dot{m}S_b-L_m\Gamma_SC_d^{1/2}u(S_p-S_b)\endoaligned}
 
 [2]: https://latex.codecogs.com/svg.image?\begin{aligned}\dot{m}(c_i(T_b-T_i)&plus;L)&=c_w\Gamma_TC_d^{1/2}u(T_p-T_b)\\\\\dot{m}S_b&=\Gamma_SC_d^{1/2}u(S_p-S_b)\\\\T_b&=\lambda_1S_b&plus;\lambda_2&plus;\lambda_3z\end{aligned}
 
