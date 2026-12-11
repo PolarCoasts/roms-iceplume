@@ -1,8 +1,8 @@
 **<font size=6>ROMS-ICEPLUME</font>**
 
-[![ver info](https://img.shields.io/badge/ROMS%20ver3.9-ICEPLUME%20ver1.1.1-brightgreen.svg)](https://github.com/ChuningWang/roms-iceplume)
+[![ver info](https://img.shields.io/badge/ROMS%20ver4.2-ICEPLUME%20ver1.2.0-brightgreen.svg)](https://github.com/ChuningWang/roms-iceplume)
 
-Buoyant plume theory coupled with Rutgers ROMS.
+Buoyant plume theory coupled with Rutgers ROMS. This repository is based on the roms-iceplume repository at https://github.com/ChuningWang/roms-iceplume developed by Chuning Wang. The README below is from that repository. This reposiotry is roms-iceplume ported to work with ROMS 4.2. 
 
 This repository contains code of the Buoyant Plume Theory (BPT)/ROMS Coupled Model. Previously the model is developed based on Kate's ROMS branch (ROMS-ice) in order to allow coupling with sea-ice model.
 
@@ -28,6 +28,7 @@ This document is an introduction to the work in process ICEPLUME module for ROMS
   - [Ver 1.1.0](#ver-1.1.0)
   - [Ver 1.1.1](#ver-1.1.1)
   - [Ver 1.1.2](#ver-1.1.2)
+  - [Ver 1.1.2](#ver-1.2.0)
 
 ---
 
@@ -228,7 +229,7 @@ To couple ICEPLUME to ROMS, a few pieces of code are added/modified in the follo
 
 ### CPP Options
 
-The current version of ICEPLUME is based on Rutgers ROMS version 3.9. To activate the basic functionality of ICEPLUME, add **#define ICEPLUME** in your application header file before compiling. Once **ICEPLUME** itself is defined, the following options can be used to add additional configurations:
+The current version of ICEPLUME is based on Rutgers ROMS version 4.2. To activate the basic functionality of ICEPLUME, add **#define ICEPLUME** in your application header file before compiling. Once **ICEPLUME** itself is defined, the following options can be used to add additional configurations:
 
 - **ICEPLUME_MELT**
 
